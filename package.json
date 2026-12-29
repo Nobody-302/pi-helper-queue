@@ -1,0 +1,50 @@
+{
+  "name": "pi-helper-queue",
+  "version": "0.1.0",
+  "description": "Makes sub-agents on a local model take turns, so they do not push each other out of the server's cache",
+  "type": "module",
+  "license": "MIT",
+  "author": "Nobody-302",
+  "homepage": "https://github.com/Nobody-302/pi-helper-queue#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nobody-302/pi-helper-queue.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Nobody-302/pi-helper-queue/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "local-llm",
+    "subagents",
+    "queue"
+  ],
+  "files": [
+    "src",
+    "CHANGELOG.md"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "typecheck": "tsc"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.12.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
